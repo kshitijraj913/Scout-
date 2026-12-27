@@ -4,7 +4,7 @@
   "description": "Gmail email importance classifier web app",
   "main": "server.js",
   "scripts": {
-    "start": "node --env-file=.env server.js""
+    "start": "node --env-file=.env server.js"
   },
   "dependencies": {
     "express": "^4.19.2",
