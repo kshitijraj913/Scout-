@@ -40,6 +40,7 @@ function renderMessages(messages) {
       <span class="badge">${msg.importance}</span>
       <div class="info">
         <div class="from">${escapeHtml(msg.from)}</div>
+        <div class="to">${escapeHtml(msg.to || '')}</div>
         <div class="subject">${escapeHtml(msg.subject)}</div>
         <div class="meta">${msg.date} · ${msg.reason}</div>
       </div>

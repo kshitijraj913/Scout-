@@ -13,6 +13,7 @@ button:hover { background: #f5f5f5; }
 .importance-medium .badge { background: #fef3c7; color: #92400e; }
 .importance-low .badge { background: #d1fae5; color: #065f46; }
 .from { font-weight: 600; }
+.to { font-size: 0.8rem; color: #666; }
 .subject { margin: 4px 0; font-size: 0.95rem; }
 .meta { font-size: 0.8rem; color: #666; }
 #detail-content { margin-top: 16px; }

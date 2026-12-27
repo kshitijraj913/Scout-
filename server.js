@@ -114,7 +114,7 @@ app.get('/api/messages', requireAuth, async (req, res) => {
         userId: 'me',
         id: msg.id,
         format: 'METADATA',
-        metadataHeaders: ['From', 'Subject', 'Date']
+        metadataHeaders: ['From', 'To', 'Subject', 'Date']
       });
 
       const headers = getResp.data.payload?.headers || [];
@@ -124,6 +124,7 @@ app.get('/api/messages', requireAuth, async (req, res) => {
         id: msg.id,
         threadId: getResp.data.threadId,
         from: getHeader('From'),
+        to: getHeader('To'),
         subject: getHeader('Subject'),
         date: getHeader('Date'),
         snippet: getResp.data.snippet || '',
